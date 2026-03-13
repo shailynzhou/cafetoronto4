@@ -1,0 +1,327 @@
+
+.topbanner{
+padding: 15px; /*  space between content and border */
+/* Other styling for the banner */
+width: 100%;
+height: 100%;
+top: 80px;
+left: -10px;
+position: absolute;
+z-index: 1;
+
+
+}
+/* banner images */
+.banner-image{
+  position:absolute;
+  width:100%;
+  height:500px;
+  top:80px;
+  left:-10px;
+  animation-name: moveleft;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+  animation-delay: 2s;
+  animation-iteration-count: 2;
+
+}
+
+@keyframes moveleft{
+  from {
+    left: -10px;
+  }
+
+  to{
+    left: -2000px;
+  }
+
+}
+
+/* Arrow button on the right side */
+.banner-arrow {
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 54px;
+  height: 54px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: rgba(250, 246, 241, 0.25); /* soft glass look */
+  color: #faf6f1;
+  font-size: 32px;
+  font-weight: 700;
+  cursor: pointer;
+  z-index: 3;
+  
+}
+.banner-arrow:hover {
+  background: rgba(250, 246, 241, 0.45);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.latest-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 22px;
+  padding-bottom: 14px;
+  position: absolute;
+  top: 670px;
+  right: 1010px;
+  font-size: 30px;
+  color: #5A604E;
+
+}
+.italic{
+  font-style: italic;
+  font-weight: 400;
+  margin-right: 6px;
+}
+
+
+/* Title */
+.banner-title {
+  color: #5A604E;
+  font-size: 48px;
+  font-weight: 700;
+  position: relative;
+  z-index: 2;
+}
+
+/* Base Arrow Style */
+.banner-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 54px;
+  height: 54px;
+  border-radius: 999px;
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(250, 246, 241, 0.25);
+  color: #faf6f1;
+  font-size: 30px;
+  font-weight: bold;
+
+  cursor: pointer;
+  z-index: 3;
+  transition: 0.2s ease;
+}
+
+/* Positioning */
+.banner-arrow.left {
+  left: 30px;
+}
+
+.banner-arrow.right {
+  right: 30px;
+}
+
+/* Hover */
+.banner-arrow:hover {
+  background: rgba(250, 246, 241, 0.45);
+  transform: translateY(-50%) scale(1.05);
+}
+
+
+.maintitle{  /* Title */
+    position: absolute;
+    left: 380px;
+    top: 280px;
+    font-size: 40px;
+    color: #5A604E; 
+  z-index: 10; /* top layer */
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Cafe names*/
+.cafe-list{
+    position: absolute;
+    left: 30px;
+    bottom: -175px;
+    font-size: 40px;
+    z-index: 2; /* top layer */
+    color: #5A604E; 
+    text-decoration: none;   /* removes underline */
+  
+}
+.cafe-link:hover {
+  color: #5A604E; 
+}
+
+.Ratelier{
+    position: absolute;
+    left: 215px;
+    bottom: -85px;
+    font-size: 40px;
+    z-index: 2; /* top layer */
+    color: #5A604E; 
+    text-decoration: none;   /* removes underline */
+}
+
+.Ratelier:hover {
+  color: #5A604E; 
+}
+
+
+.CafexBica{
+    position: absolute;
+    left: 415px;
+    bottom: -85px;
+    font-size: 40px;
+    z-index: 2; /* top layer */
+    color: #5A604E; 
+    text-decoration: none;   /* removes underline */
+    display: flex;
+}
+.CafexBica:hover {
+  color: #5A604E; 
+}
+
+.ProjectSeoul{
+    position: absolute;
+    right: -190px;
+    bottom: -135px;
+    font-size: 40px;
+    z-index: 2; /* top layer */
+    color: #5A604E; 
+    text-decoration: none;   /* removes underline */
+   
+}
+.ProjectSeoul:hover {
+  color: #5A604E; 
+}
+
+.BrandorCoffee{
+    position: absolute;
+    left:-190px;
+    bottom: -270px;
+    font-size: 40px;
+    z-index: 2; /* top layer */
+    color: #5A604E; 
+    text-decoration: none;   /* removes underline */
+   
+}
+.BrandorCoffee:hover {
+  color: #5A604E; 
+}
+
+.DEAN{
+   position: absolute;
+    left:205px;
+    bottom: -66px;
+    font-size: 40px;
+    z-index: 2; /* top layer */
+    color: #5A604E; 
+    text-decoration: none;   /* removes underline */
+    display: flex;
+}
+.DEAN:hover {
+  color: #5A604E; 
+}
+
+
+/* Section */
+.section1{
+position: absolute;
+padding: 15px;
+width: 300px;
+height: 380px;
+top:  770px;
+left: 150px;
+z-index: 1; /* bottom layer */
+background-image: url("cafeforet1.jpeg");
+background-repeat: no-repeat;
+}
+.section2{
+position: absolute;
+padding: 15px;
+width: 300px;
+height: 380px;
+top: 770px;
+left: 550px;
+z-index: 1; /* bottom layer */
+background-image: url("ratelier2.jpeg");
+background-repeat: no-repeat;
+}
+.section3{
+position: absolute;
+padding: 15px;
+width: 300px;
+height: 380px;
+top: 770px;
+left: 950px;
+z-index: 1; /* bottom layer */
+background-image: url("CafexBica3.jpeg");
+background-repeat: no-repeat;
+}
+.section4{
+position: absolute;
+padding: 15px;
+width: 300px;
+height: 380px;
+top: 1220px;
+left: 150px;
+z-index: 1; /* bottom layer */
+background-image: url("Brandor4.jpeg");
+background-repeat: no-repeat;
+}
+
+.section5{
+position: absolute;
+padding: 15px;
+width: 300px;
+height: 380px;
+top: 1220px;
+left: 550px;
+z-index: 1; /* bottom layer */
+background-image: url("Project5.jpeg");
+background-repeat: no-repeat;
+}
+
+.section6{
+position: absolute;
+padding: 15px;
+width: 300px;
+height: 380px;
+top: 1220px;
+left: 950px;
+z-index: 1; /* bottom layer */
+background-image: url("10Dean6.jpeg");
+background-repeat: no-repeat;
+}
+
+.dashboard {
+  background: #faf6f1;
+  padding: 18px 30px;
+  Top: 1px;
+  position: absolute;
+  width: 2000px;
+  height: 50px;
+  left: -10px;
+}
+
+/* Navbar style */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Left section (About link) */
+.nav-left {
+    flex: 1;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-size: 18px;
+    color: #5A604E;  /* dark greenish color */
+    font-weight: 600;
+    position: absolute;
+}
